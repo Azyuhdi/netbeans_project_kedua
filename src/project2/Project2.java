@@ -12,6 +12,7 @@ public class Project2 {
         System.out.println("Hello Ahmad"); 
         System.out.println("Hello Saifuddin"); 
         System.out.println("Hello Azyuhdi"); 
+        System.out.println("Hello Semuanya");
     }
     
 }
